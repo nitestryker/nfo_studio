@@ -1,0 +1,163 @@
+{
+  "id": "elite_bbs",
+  "name": "Elite BBS",
+  "style": "BBS advert",
+  "description": "Bulletin-board advert layout. Node numbers optional, attitude mandatory.",
+  "width": 80,
+  "fields": [
+    {
+      "id": "group",
+      "label": "Group Name",
+      "hint": "shown in the banner"
+    },
+    {
+      "id": "release_name",
+      "label": "Release Name"
+    },
+    {
+      "id": "version",
+      "label": "Version"
+    },
+    {
+      "id": "date",
+      "label": "Release Date",
+      "default": "@today"
+    },
+    {
+      "id": "cracker",
+      "label": "Cracker / Author"
+    },
+    {
+      "id": "os",
+      "label": "OS / Platform"
+    },
+    {
+      "id": "size",
+      "label": "Size / Disks"
+    },
+    {
+      "id": "description",
+      "label": "Description",
+      "multiline": true
+    },
+    {
+      "id": "members",
+      "label": "Group Members",
+      "multiline": true
+    },
+    {
+      "id": "contact",
+      "label": "Contact",
+      "multiline": true
+    },
+    {
+      "id": "greets",
+      "label": "Greets",
+      "multiline": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "header",
+      "label": "Header",
+      "lines": [
+        "▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀",
+        "",
+        "{group:^80}",
+        "                         ─═≡ THE ELiTE HEADQUARTERS ≡═─",
+        "",
+        "▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀",
+        "",
+        "                                  now serving:",
+        "{release_name:^80}",
+        "{version:^80}",
+        ""
+      ]
+    },
+    {
+      "id": "release",
+      "label": "Release Info",
+      "lines": [
+        "╓──────────────────────────────────────────────────────────────────────────────╖",
+        "║  date: {date:<16} cracked by: {cracker:<16} os: {os:<20}║",
+        "║  size: {size:<70}║",
+        "╙──────────────────────────────────────────────────────────────────────────────╜"
+      ]
+    },
+    {
+      "id": "description",
+      "label": "Description",
+      "optional": true,
+      "field": "description",
+      "wrap": 72,
+      "header": [
+        "",
+        "                                 ≡ THE GOODS ≡",
+        ""
+      ],
+      "line": "    {line:<72}",
+      "footer": [
+        ""
+      ]
+    },
+    {
+      "id": "members",
+      "label": "Members",
+      "optional": true,
+      "field": "members",
+      "wrap": 72,
+      "header": [
+        "▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀",
+        "",
+        "                                  ≡ THE CREW ≡",
+        ""
+      ],
+      "line": "{line:^80}",
+      "footer": [
+        ""
+      ]
+    },
+    {
+      "id": "contact",
+      "label": "Contact",
+      "optional": true,
+      "field": "contact",
+      "wrap": 72,
+      "header": [
+        "▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀",
+        "",
+        "                                  ≡ REACH US ≡",
+        ""
+      ],
+      "line": "{line:^80}",
+      "footer": [
+        ""
+      ]
+    },
+    {
+      "id": "greets",
+      "label": "Greets",
+      "optional": true,
+      "field": "greets",
+      "wrap": 72,
+      "header": [
+        "▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀",
+        "",
+        "                                   ≡ SHOUTS ≡",
+        ""
+      ],
+      "line": "{line:^80}",
+      "footer": [
+        ""
+      ]
+    },
+    {
+      "id": "footer",
+      "label": "Footer",
+      "lines": [
+        "",
+        "▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀"
+      ]
+    }
+  ]
+}

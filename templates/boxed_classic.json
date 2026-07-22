@@ -1,0 +1,180 @@
+{
+  "id": "boxed_classic",
+  "name": "Boxed Classic",
+  "style": "Double-line box",
+  "description": "Traditional double-line box layout. The all-rounder.",
+  "width": 80,
+  "fields": [
+    {
+      "id": "group",
+      "label": "Group Name",
+      "hint": "shown in the banner"
+    },
+    {
+      "id": "release_name",
+      "label": "Release Name"
+    },
+    {
+      "id": "version",
+      "label": "Version"
+    },
+    {
+      "id": "date",
+      "label": "Release Date",
+      "default": "@today"
+    },
+    {
+      "id": "supplier",
+      "label": "Supplier"
+    },
+    {
+      "id": "cracker",
+      "label": "Cracker / Author"
+    },
+    {
+      "id": "os",
+      "label": "OS / Platform"
+    },
+    {
+      "id": "size",
+      "label": "Size / Disks"
+    },
+    {
+      "id": "description",
+      "label": "Description",
+      "multiline": true
+    },
+    {
+      "id": "notes",
+      "label": "Release Notes",
+      "multiline": true
+    },
+    {
+      "id": "install",
+      "label": "Install Notes",
+      "multiline": true
+    },
+    {
+      "id": "greets",
+      "label": "Greets",
+      "multiline": true
+    },
+    {
+      "id": "contact",
+      "label": "Contact",
+      "multiline": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "header",
+      "label": "Header",
+      "lines": [
+        "╔══════════════════════════════════════════════════════════════════════════════╗",
+        "║                                                                              ║",
+        "║{group:^78}║",
+        "║                               P R E S E N T S                                ║",
+        "║                                                                              ║",
+        "╠══════════════════════════════════════════════════════════════════════════════╣"
+      ]
+    },
+    {
+      "id": "release",
+      "label": "Release Info",
+      "lines": [
+        "║                                                                              ║",
+        "║{release_name:^78}║",
+        "║{version:^78}║",
+        "║                                                                              ║",
+        "╟──────────────────────────────────────────────────────────────────────────────╢",
+        "║  Date..........: {date:<58}  ║",
+        "║  Supplier......: {supplier:<58}  ║",
+        "║  Cracker.......: {cracker:<58}  ║",
+        "║  OS............: {os:<58}  ║",
+        "║  Size..........: {size:<58}  ║",
+        "╟──────────────────────────────────────────────────────────────────────────────╢"
+      ]
+    },
+    {
+      "id": "description",
+      "label": "Description",
+      "optional": true,
+      "field": "description",
+      "wrap": 72,
+      "header": [
+        "║                               [ DESCRiPTiON ]                                ║",
+        "║                                                                              ║"
+      ],
+      "line": "║   {line:<72}   ║",
+      "footer": [
+        "║                                                                              ║",
+        "╟──────────────────────────────────────────────────────────────────────────────╢"
+      ]
+    },
+    {
+      "id": "notes",
+      "label": "Release Notes",
+      "optional": true,
+      "field": "notes",
+      "wrap": 72,
+      "header": [
+        "║                              [ RELEASE NOTES ]                               ║",
+        "║                                                                              ║"
+      ],
+      "line": "║   {line:<72}   ║",
+      "footer": [
+        "║                                                                              ║",
+        "╟──────────────────────────────────────────────────────────────────────────────╢"
+      ]
+    },
+    {
+      "id": "install",
+      "label": "Install Notes",
+      "optional": true,
+      "field": "install",
+      "wrap": 72,
+      "header": [
+        "║                              [ iNSTALL NOTES ]                               ║",
+        "║                                                                              ║"
+      ],
+      "line": "║   {line:<72}   ║",
+      "footer": [
+        "║                                                                              ║",
+        "╟──────────────────────────────────────────────────────────────────────────────╢"
+      ]
+    },
+    {
+      "id": "greets",
+      "label": "Greets",
+      "optional": true,
+      "field": "greets",
+      "wrap": 72,
+      "header": [
+        "║                                  [ GREETS ]                                  ║",
+        "║                                                                              ║"
+      ],
+      "line": "║{line:^78}║",
+      "footer": [
+        "║                                                                              ║"
+      ]
+    },
+    {
+      "id": "contact",
+      "label": "Contact",
+      "optional": true,
+      "field": "contact",
+      "wrap": 72,
+      "header": [
+        "╠══════════════════════════════════════════════════════════════════════════════╣"
+      ],
+      "line": "║{line:^78}║"
+    },
+    {
+      "id": "footer",
+      "label": "Footer",
+      "lines": [
+        "╚══════════════════════════════════════════════════════════════════════════════╝"
+      ]
+    }
+  ]
+}

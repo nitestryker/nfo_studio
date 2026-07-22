@@ -1,0 +1,146 @@
+{
+  "id": "razor_style",
+  "name": "Razor Edge",
+  "style": "Slash art / dotted labels",
+  "description": "Hard-edged slash banner with dotted data labels. RZR vibes.",
+  "width": 80,
+  "fields": [
+    {
+      "id": "group",
+      "label": "Group Name",
+      "hint": "shown in the banner"
+    },
+    {
+      "id": "release_name",
+      "label": "Release Name"
+    },
+    {
+      "id": "version",
+      "label": "Version"
+    },
+    {
+      "id": "date",
+      "label": "Release Date",
+      "default": "@today"
+    },
+    {
+      "id": "supplier",
+      "label": "Supplier"
+    },
+    {
+      "id": "cracker",
+      "label": "Cracker / Author"
+    },
+    {
+      "id": "os",
+      "label": "OS / Platform"
+    },
+    {
+      "id": "size",
+      "label": "Size / Disks"
+    },
+    {
+      "id": "notes",
+      "label": "Release Notes",
+      "multiline": true
+    },
+    {
+      "id": "install",
+      "label": "Install Notes",
+      "multiline": true
+    },
+    {
+      "id": "greets",
+      "label": "Greets",
+      "multiline": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "header",
+      "label": "Header",
+      "lines": [
+        "",
+        "        ____ ____ ____ ____ ____ ____ ____ ____ ____ ____ ____ ____ ____",
+        "{group:^80}",
+        "▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀",
+        "{release_name:^80}",
+        "{version:^80}",
+        "▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀",
+        ""
+      ]
+    },
+    {
+      "id": "release",
+      "label": "Release Info",
+      "lines": [
+        "      Date .............: {date:<52}",
+        "      Supplier .........: {supplier:<52}",
+        "      Cracker ..........: {cracker:<52}",
+        "      OS ...............: {os:<52}",
+        "      Size .............: {size:<52}",
+        "",
+        "────────────────────────────────────────────────────────────────────────────────"
+      ]
+    },
+    {
+      "id": "notes",
+      "label": "Release Notes",
+      "optional": true,
+      "field": "notes",
+      "wrap": 68,
+      "header": [
+        "",
+        "                             ▓▒░ RELEASE NOTES ░▒▓",
+        ""
+      ],
+      "line": "      {line:<68}",
+      "footer": [
+        "",
+        "────────────────────────────────────────────────────────────────────────────────"
+      ]
+    },
+    {
+      "id": "install",
+      "label": "Install",
+      "optional": true,
+      "field": "install",
+      "wrap": 68,
+      "header": [
+        "",
+        "                                ▓▒░ iNSTALL ░▒▓",
+        ""
+      ],
+      "line": "      {line:<68}",
+      "footer": [
+        "",
+        "────────────────────────────────────────────────────────────────────────────────"
+      ]
+    },
+    {
+      "id": "greets",
+      "label": "Greets",
+      "optional": true,
+      "field": "greets",
+      "wrap": 68,
+      "header": [
+        "",
+        "                                 ▓▒░ GREETS ░▒▓",
+        ""
+      ],
+      "line": "{line:^80}",
+      "footer": [
+        ""
+      ]
+    },
+    {
+      "id": "footer",
+      "label": "Footer",
+      "lines": [
+        "▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀",
+        "{group:^80}",
+        "▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀"
+      ]
+    }
+  ]
+}

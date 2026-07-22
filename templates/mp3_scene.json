@@ -1,0 +1,144 @@
+{
+  "id": "mp3_scene",
+  "name": "MP3 Scene",
+  "style": "Music release",
+  "description": "Classic MP3 release NFO with format info and a track list.",
+  "width": 80,
+  "fields": [
+    {
+      "id": "group",
+      "label": "Group Name",
+      "hint": "shown in the banner"
+    },
+    {
+      "id": "release_name",
+      "label": "Release Name"
+    },
+    {
+      "id": "version",
+      "label": "Version"
+    },
+    {
+      "id": "date",
+      "label": "Release Date",
+      "default": "@today"
+    },
+    {
+      "id": "supplier",
+      "label": "Supplier"
+    },
+    {
+      "id": "format",
+      "label": "Format / Bitrate"
+    },
+    {
+      "id": "genre",
+      "label": "Genre"
+    },
+    {
+      "id": "size",
+      "label": "Size / Disks"
+    },
+    {
+      "id": "tracks",
+      "label": "Track List",
+      "multiline": true
+    },
+    {
+      "id": "notes",
+      "label": "Release Notes",
+      "multiline": true
+    },
+    {
+      "id": "greets",
+      "label": "Greets",
+      "multiline": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "header",
+      "label": "Header",
+      "lines": [
+        "────────────────────────────────────────────────────────────────────────────────",
+        "{group:^80}",
+        "                             · team mp3 division ·",
+        "────────────────────────────────────────────────────────────────────────────────",
+        "",
+        "{release_name:^80}",
+        "",
+        "════════════════════════════════════════════════════════════════════════════════"
+      ]
+    },
+    {
+      "id": "release",
+      "label": "Release Info",
+      "lines": [
+        "  Artist/Title .....: {release_name:<57}",
+        "  Date .............: {date:<57}",
+        "  Supplier .........: {supplier:<57}",
+        "  Format ...........: {format:<57}",
+        "  Genre ............: {genre:<57}",
+        "  Size .............: {size:<57}",
+        "════════════════════════════════════════════════════════════════════════════════"
+      ]
+    },
+    {
+      "id": "tracks",
+      "label": "Track List",
+      "optional": true,
+      "field": "tracks",
+      "wrap": 74,
+      "header": [
+        "",
+        "─[ TRACK LiST ]─────────────────────────────────────────────────────────────────",
+        ""
+      ],
+      "line": "   {line:<74}",
+      "footer": [
+        "",
+        "════════════════════════════════════════════════════════════════════════════════"
+      ]
+    },
+    {
+      "id": "notes",
+      "label": "Notes",
+      "optional": true,
+      "field": "notes",
+      "wrap": 74,
+      "header": [
+        "",
+        "─[ RiP NOTES ]──────────────────────────────────────────────────────────────────",
+        ""
+      ],
+      "line": "   {line:<74}",
+      "footer": [
+        "",
+        "════════════════════════════════════════════════════════════════════════════════"
+      ]
+    },
+    {
+      "id": "greets",
+      "label": "Greets",
+      "optional": true,
+      "field": "greets",
+      "wrap": 74,
+      "header": [
+        ""
+      ],
+      "line": "{line:^80}",
+      "footer": [
+        ""
+      ]
+    },
+    {
+      "id": "footer",
+      "label": "Footer",
+      "lines": [
+        "────────────────────────────────────────────────────────────────────────────────",
+        "{group:^80}",
+        "────────────────────────────────────────────────────────────────────────────────"
+      ]
+    }
+  ]
+}

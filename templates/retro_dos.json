@@ -1,0 +1,123 @@
+{
+  "id": "retro_dos",
+  "name": "Retro DOS",
+  "style": "Single-line box",
+  "description": "Light single-line box, straight out of a DOS installer.",
+  "width": 80,
+  "fields": [
+    {
+      "id": "group",
+      "label": "Group Name",
+      "hint": "shown in the banner"
+    },
+    {
+      "id": "release_name",
+      "label": "Release Name"
+    },
+    {
+      "id": "version",
+      "label": "Version"
+    },
+    {
+      "id": "date",
+      "label": "Release Date",
+      "default": "@today"
+    },
+    {
+      "id": "cracker",
+      "label": "Cracker / Author"
+    },
+    {
+      "id": "os",
+      "label": "OS / Platform"
+    },
+    {
+      "id": "size",
+      "label": "Size / Disks"
+    },
+    {
+      "id": "description",
+      "label": "Description",
+      "multiline": true
+    },
+    {
+      "id": "install",
+      "label": "Install Notes",
+      "multiline": true
+    },
+    {
+      "id": "greets",
+      "label": "Greets",
+      "multiline": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "header",
+      "label": "Header",
+      "lines": [
+        "┌──────────────────────────────────────────────────────────────────────────────┐",
+        "│{group:^78}│",
+        "│                               proudly presents                               │",
+        "├──────────────────────────────────────────────────────────────────────────────┤",
+        "│{release_name:^78}│",
+        "│{version:^78}│",
+        "├──────────────────────────────────────────────────────────────────────────────┤"
+      ]
+    },
+    {
+      "id": "release",
+      "label": "Release Info",
+      "lines": [
+        "│  Date..........: {date:<58}  │",
+        "│  Cracked by....: {cracker:<58}  │",
+        "│  OS............: {os:<58}  │",
+        "│  Size..........: {size:<58}  │",
+        "├──────────────────────────────────────────────────────────────────────────────┤"
+      ]
+    },
+    {
+      "id": "description",
+      "label": "Description",
+      "optional": true,
+      "field": "description",
+      "wrap": 72,
+      "header": [
+        "│································ Description ·································│"
+      ],
+      "line": "│   {line:<72}   │",
+      "footer": [
+        "├──────────────────────────────────────────────────────────────────────────────┤"
+      ]
+    },
+    {
+      "id": "install",
+      "label": "Install",
+      "optional": true,
+      "field": "install",
+      "wrap": 72,
+      "header": [
+        "│·································· Install ···································│"
+      ],
+      "line": "│   {line:<72}   │",
+      "footer": [
+        "├──────────────────────────────────────────────────────────────────────────────┤"
+      ]
+    },
+    {
+      "id": "greets",
+      "label": "Greets",
+      "optional": true,
+      "field": "greets",
+      "wrap": 72,
+      "line": "│{line:^78}│"
+    },
+    {
+      "id": "footer",
+      "label": "Footer",
+      "lines": [
+        "└──────────────────────────────────────────────────────────────────────────────┘"
+      ]
+    }
+  ]
+}

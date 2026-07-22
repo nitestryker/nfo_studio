@@ -1,0 +1,127 @@
+{
+  "id": "fairlight_clean",
+  "name": "Fairlight Clean",
+  "style": "Centered / thin rules",
+  "description": "Airy centered layout with thin rules. Understated and classy.",
+  "width": 80,
+  "fields": [
+    {
+      "id": "group",
+      "label": "Group Name",
+      "hint": "shown in the banner"
+    },
+    {
+      "id": "release_name",
+      "label": "Release Name"
+    },
+    {
+      "id": "version",
+      "label": "Version"
+    },
+    {
+      "id": "date",
+      "label": "Release Date",
+      "default": "@today"
+    },
+    {
+      "id": "supplier",
+      "label": "Supplier"
+    },
+    {
+      "id": "cracker",
+      "label": "Cracker / Author"
+    },
+    {
+      "id": "os",
+      "label": "OS / Platform"
+    },
+    {
+      "id": "size",
+      "label": "Size / Disks"
+    },
+    {
+      "id": "description",
+      "label": "Description",
+      "multiline": true
+    },
+    {
+      "id": "greets",
+      "label": "Greets",
+      "multiline": true
+    },
+    {
+      "id": "website",
+      "label": "Website"
+    }
+  ],
+  "sections": [
+    {
+      "id": "header",
+      "label": "Header",
+      "lines": [
+        "· · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · ",
+        "",
+        "{group:^80}",
+        "                            ─── p r e s e n t s ───",
+        "",
+        "{release_name:^80}",
+        "{version:^80}",
+        "",
+        "· · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · ",
+        ""
+      ]
+    },
+    {
+      "id": "release",
+      "label": "Release Info",
+      "lines": [
+        "                                Date: {date:<20}",
+        "             Supplied by {supplier:<16} · Cracked by {cracker:<16}",
+        "                             {os:<12} · {size:<14}",
+        "",
+        "· · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · "
+      ]
+    },
+    {
+      "id": "description",
+      "label": "Description",
+      "optional": true,
+      "field": "description",
+      "wrap": 60,
+      "header": [
+        ""
+      ],
+      "line": "{line:^80}",
+      "footer": [
+        "",
+        "· · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · "
+      ]
+    },
+    {
+      "id": "greets",
+      "label": "Greets",
+      "optional": true,
+      "field": "greets",
+      "wrap": 60,
+      "header": [
+        "",
+        "                               ─── greetings ───",
+        ""
+      ],
+      "line": "{line:^80}",
+      "footer": [
+        "",
+        "· · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · · "
+      ]
+    },
+    {
+      "id": "footer",
+      "label": "Footer",
+      "lines": [
+        "",
+        "{group:^80}",
+        "{website:^80}"
+      ]
+    }
+  ]
+}

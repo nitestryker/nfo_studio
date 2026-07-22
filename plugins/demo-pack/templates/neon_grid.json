@@ -1,0 +1,20 @@
+{
+  "id": "neon_grid",
+  "name": "Neon Grid",
+  "style": "plugin template",
+  "description": "A plugin-provided template proving drop-in discovery works.",
+  "width": 80,
+  "fields": [
+    {"id": "group", "label": "Group"},
+    {"id": "release_name", "label": "Release"},
+    {"id": "version", "label": "Version"}
+  ],
+  "sections": [
+    {"id": "header", "lines": [
+      "################################################################################",
+      "#  {group:<76}#",
+      "#  {release_name} {version:<64}#",
+      "################################################################################"
+    ]}
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "id": "cyberpunk_glitch",
+  "name": "Cyberpunk Glitch",
+  "style": "Half-blocks / angles",
+  "description": "Angular ▄▀ glitch styling. Neon terminal aesthetics.",
+  "width": 80,
+  "fields": [
+    {
+      "id": "group",
+      "label": "Group Name",
+      "hint": "shown in the banner"
+    },
+    {
+      "id": "release_name",
+      "label": "Release Name"
+    },
+    {
+      "id": "version",
+      "label": "Version"
+    },
+    {
+      "id": "date",
+      "label": "Release Date",
+      "default": "@today"
+    },
+    {
+      "id": "cracker",
+      "label": "Cracker / Author"
+    },
+    {
+      "id": "os",
+      "label": "OS / Platform"
+    },
+    {
+      "id": "size",
+      "label": "Size / Disks"
+    },
+    {
+      "id": "description",
+      "label": "Description",
+      "multiline": true
+    },
+    {
+      "id": "notes",
+      "label": "Release Notes",
+      "multiline": true
+    },
+    {
+      "id": "greets",
+      "label": "Greets",
+      "multiline": true
+    },
+    {
+      "id": "website",
+      "label": "Website"
+    }
+  ],
+  "sections": [
+    {
+      "id": "header",
+      "label": "Header",
+      "lines": [
+        "▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄",
+        "█▀                                                                            ▀█",
+        "█{group:^78}█",
+        "█{release_name:^78}█",
+        "█{version:^78}█",
+        "█▄                                                                            ▄█",
+        "▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀"
+      ]
+    },
+    {
+      "id": "release",
+      "label": "Release Info",
+      "lines": [
+        "",
+        "  ┌─[ SYS.DATA ]────────────────────────────────────────────────────────────────",
+        "  │ date....... {date:<63}",
+        "  │ cracker.... {cracker:<63}",
+        "  │ platform... {os:<63}",
+        "  │ size....... {size:<63}",
+        "  └─────────────────────────────────────────────────────────────────────────────",
+        ""
+      ]
+    },
+    {
+      "id": "description",
+      "label": "Description",
+      "optional": true,
+      "field": "description",
+      "wrap": 72,
+      "header": [
+        "  ┌─[ TRANSMISSION ]────────────────────────────────────────────────────────────"
+      ],
+      "line": "  │ {line:<76}",
+      "footer": [
+        "  └─────────────────────────────────────────────────────────────────────────────",
+        ""
+      ]
+    },
+    {
+      "id": "notes",
+      "label": "Notes",
+      "optional": true,
+      "field": "notes",
+      "wrap": 72,
+      "header": [
+        "  ┌─[ NOTES.TXT ]───────────────────────────────────────────────────────────────"
+      ],
+      "line": "  │ {line:<76}",
+      "footer": [
+        "  └─────────────────────────────────────────────────────────────────────────────",
+        ""
+      ]
+    },
+    {
+      "id": "greets",
+      "label": "Greets",
+      "optional": true,
+      "field": "greets",
+      "wrap": 72,
+      "header": [
+        "  ┌─[ SHOUTS ]──────────────────────────────────────────────────────────────────"
+      ],
+      "line": "  │ {line:<76}",
+      "footer": [
+        "  └─────────────────────────────────────────────────────────────────────────────",
+        ""
+      ]
+    },
+    {
+      "id": "footer",
+      "label": "Footer",
+      "lines": [
+        "▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄",
+        "█{group:^78}█",
+        "█{website:^78}█",
+        "▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀"
+      ]
+    }
+  ]
+}

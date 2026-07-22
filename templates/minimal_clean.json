@@ -1,0 +1,117 @@
+{
+  "id": "minimal_clean",
+  "name": "Minimal",
+  "style": "Plain text",
+  "description": "No art, no borders. Just clean, readable information.",
+  "width": 80,
+  "fields": [
+    {
+      "id": "group",
+      "label": "Group Name",
+      "hint": "shown in the banner"
+    },
+    {
+      "id": "release_name",
+      "label": "Release Name"
+    },
+    {
+      "id": "version",
+      "label": "Version"
+    },
+    {
+      "id": "date",
+      "label": "Release Date",
+      "default": "@today"
+    },
+    {
+      "id": "cracker",
+      "label": "Cracker / Author"
+    },
+    {
+      "id": "os",
+      "label": "OS / Platform"
+    },
+    {
+      "id": "size",
+      "label": "Size / Disks"
+    },
+    {
+      "id": "description",
+      "label": "Description",
+      "multiline": true
+    },
+    {
+      "id": "install",
+      "label": "Install Notes",
+      "multiline": true
+    },
+    {
+      "id": "website",
+      "label": "Website"
+    }
+  ],
+  "sections": [
+    {
+      "id": "header",
+      "label": "Header",
+      "lines": [
+        "{group} presents",
+        "",
+        "  {release_name} {version}",
+        "",
+        "--------------------------------------------------------------------------------"
+      ]
+    },
+    {
+      "id": "release",
+      "label": "Release Info",
+      "lines": [
+        "  date     : {date:<66}",
+        "  cracker  : {cracker:<66}",
+        "  platform : {os:<66}",
+        "  size     : {size:<66}",
+        "--------------------------------------------------------------------------------"
+      ]
+    },
+    {
+      "id": "description",
+      "label": "Description",
+      "optional": true,
+      "field": "description",
+      "wrap": 76,
+      "header": [
+        ""
+      ],
+      "line": "  {line:<76}",
+      "footer": [
+        "",
+        "--------------------------------------------------------------------------------"
+      ]
+    },
+    {
+      "id": "install",
+      "label": "Install",
+      "optional": true,
+      "field": "install",
+      "wrap": 76,
+      "header": [
+        "",
+        "  install:",
+        ""
+      ],
+      "line": "  {line:<76}",
+      "footer": [
+        "",
+        "--------------------------------------------------------------------------------"
+      ]
+    },
+    {
+      "id": "footer",
+      "label": "Footer",
+      "lines": [
+        "",
+        "  {group} - {website}"
+      ]
+    }
+  ]
+}
